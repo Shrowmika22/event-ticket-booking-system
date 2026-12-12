@@ -1,0 +1,16 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.env
+instance/
+*.db
+node_modules/
+dist/
+coverage/
+frontend/.vite/
+screenshots/*.png
+
